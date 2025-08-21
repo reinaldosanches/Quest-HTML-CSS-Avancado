@@ -1,0 +1,161 @@
+body {
+    background: url(../images/bg-desktop.svg);
+    background-color: hsl(257, 40%, 49%);
+    display: grid;
+    grid-template-areas: "header header"
+                         "main main"
+                         "footer footer";
+    grid-template-columns: repeat(2, 1fr);
+    
+    margin: 50px 50px;
+    font-family: "Open Sans", sans-serif;
+
+}
+
+.main  {
+    grid-area: main;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.main .ilustration {
+    height: 100%;
+    width: 100%;
+    margin-top: 12%;
+   
+}
+
+.main .title-descripition h1 {
+    font-weight: 600;
+    font-size: 35px;
+    color: white;
+    display: flex;
+    align-content: center;
+    justify-content: center;
+    margin-top: 25%;
+    max-width: 450px;
+    margin-left: 40px;
+    line-height: 50px;
+}
+
+.main .title-descripition p {
+    color: white;
+    display: flex;
+    align-content: center;
+    justify-content: center;
+    margin-top: 5%;
+    max-width: 450px;
+    margin-left: 40px;
+    line-height: 25px;
+    
+}
+
+.main .title-descripition .btn a {
+    color: hsl(257, 40%, 49%);
+    background-color: white;
+    padding: 10px 50px;
+    border-radius: 50px;
+    display: flex;
+    align-self: flex-start; 
+    margin-right: 65%;
+    transition: 0.3s;   
+}
+
+.main .title-descripition .btn a:hover {
+    color: white;
+    background-color: hsl(300, 69%, 71%);
+}
+
+.footer {
+    grid-area: footer;
+    display: flex;
+    justify-content: flex-end;
+    font-size: 20px;
+    
+            
+}
+
+.footer .social a i{
+    color: white;
+    border: solid 1px ;
+    border-radius: 50px;
+    padding: 10px;
+    margin-right: 20px;
+    transition: 0.3s;
+    margin-top: 20px;
+    
+}
+
+.footer .social a i:hover {
+    color: hsl(300, 69%, 71%);
+}
+
+
+
+
+
+
+
+
+@media (max-width: 768px) {
+  body {
+    background: url(../images/bg-mobile.svg) no-repeat top center;
+    background-color: hsl(257, 40%, 49%);
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    margin: 20px;
+
+  }
+  .header .image-logo img {
+    max-width: 180px;
+  }
+  .main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .main .ilustration img {
+    max-width: 360px;
+    margin: 0;
+  }
+
+  .main .title-descripition {
+    text-align: center;
+    margin-top: 30px;
+  }
+
+  .main .title-descripition h1 {
+    font-size: 24px;
+    line-height: 36px;
+    margin: 0 auto;
+    max-width: 90%;
+  }
+
+  .main .title-descripition p {
+    font-size: 16px;
+    line-height: 24px;
+    margin: 20px auto;
+    max-width: 90%;
+    margin-bottom: 30px;
+  }
+
+  .main .title-descripition .btn a {
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+    padding: 12px 60px;
+    font-size: 16px;
+  }
+
+  .footer {
+    justify-content: center;
+    margin-top: 80px;
+  }
+
+  .footer .social a i {
+    margin: 0 5px;
+    font-size: 15px;
+  }
+}
